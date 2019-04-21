@@ -1,5 +1,3 @@
-# Google Season of Docs (GSoD)
-
 [Google Season of Docs](https://developers.google.com/season-of-docs/docs/) aims to "provide a framework for technical writers and open source projects to work together towards the common goal of improving an open source project's documentation."
 
 ### How does it work?
