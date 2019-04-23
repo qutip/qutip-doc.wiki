@@ -34,6 +34,11 @@ The other task would be to design new tutorials which teach quantum physics with
 An additional task would be to make a `qutip/papers` section which reproduces interesting results from research papers using QuTiP. There are some examples such as the [qutip.piqs]() notebooks, optics or even a completely independent set of docs, e.g., matsubara(). A set of instructions on how to "Make your code count" should complement this so that researchers can easily add their code examples as a supplement to their research papers which use QuTiP.
 
 ### 1 - Re-rendering docs
+
+#### Skills
+The ideal candidate is a technical writer already familiar with open-source tools relevant to build a documentation. 
+
+#### Tasks
 - The single major task would be fixing current Sphinx incompatibilities, which currently require a tailored setting of dependencies every time the documentation is built. Note that the documentation is built from the `qutip/qutip-doc` and not from the `qutip/qutip` one. See [PR 70](https://github.com/qutip/qutip-doc/pull/70), which began addressing a complete re-rendering of the basic documentation from scratch.
 
 - Add an automated running of the scripts which generate the different plots without using the Ipython directives as sometimes they break the whole documentation building process. One alternative would be to use [sphinx doctests](http://www.sphinx-doc.org/en/master/usage/extensions/doctest.html) to run code snippets.
@@ -55,61 +60,65 @@ All of the tasks listed above will not require previous knowledge of QuTiP for t
 
 ### 2 - Quantum mechanics course with QuTiP
 
+#### Skills
+The ideal candidate is a technical writer familiar with quantum optics and quantum information (graduate level course). The candidate is also familiar with [Jupyter Notebooks](https://jupyter.org/) and possibly with [My Binder](https://mybinder.org/). Bonus points for familiarity with [Bokeh](https://bokeh.pydata.org) or other interactive tools.  
 
+#### Tasks
+
+This project idea stems from the opportunity of extending the way QuTiP is used to teach quantum optics and quantum information science. A series of lectures could be tailored on the following main points:
 
 - Quantum states and their representation
-qubit states - vector and Bloch sphere
-fock, coherent
-mixed states, density matrices
-Hilbert spaces, compound systems
+* qubit states - vector and Bloch sphere (using the `Bloch` class)
+* fock, coherent states (using the `fock` and `coherent` functions)
+* mixed states, density matrices
+* Hilbert spaces, compound systems (using the `tensor` function)
 
 - Quantum operators
-Unitary transformations
-Measurement operators
+* Unitary transformations
+* Measurement operators
 
 - Unitary evolution
-The Hamiltonian
-Schrödinger equation
-state evolution
-Schrödinger operator equation
-unitary operator evolution
-Time-dependent Hamiltonians
+* The Hamiltonian
+* Schrödinger equation (using `mesolve`)
+* state evolution
+* Schrödinger operator equation
+* unitary operator evolution
+* Time-dependent Hamiltonians
 
 - Open quantum systems
 * System environment interactions
-* Lindblad model
-* Bloch-Redfield model
-* Hierarchy Equations of Motion (HEOM)
+* Lindblad model (using `mesolve`)
+* Bloch-Redfield model (using the `bloch_redfield_solve `)
+* Hierarchy Equations of Motion (using the `HEOMSolver`)
 
 - Stochastic
-* Stochastic Schrödinger equation
+* Stochastic Schrödinger equation (`ssesolve`)
 * Stochastic master equations (`smesolve`)
-* Monte-Carlo quantum trajectories
+* Monte-Carlo quantum trajectories (`mcsolve`)
 
 - Quantum Optics
 * Jaynes Cummings model
 Rotating-wave approximation (RWA) and the ultrastrong-coupling regime
 * Opto-mechanics systems
 
-- Quantum Information Processing
+- Quantum Information Processing (using the `qip` module)
 * Gates informations
 * Circuits
 * Algorithms
 * Error protection / correction
 
-- Quantum Control
+- Quantum Control 
 * Control theory 
 	- controls and targets
 	- Lie rank criterion
 
-- Optimisation algorithms
+- Optimisation algorithms (using the `pulseoptim` module)
 	- GRAPE
 	- CRAB
 	- Krotov
 
 - Many-body systems
-	Permutational invariant quantum solver (PIQS), lattice models (developed in GSOC 2019)
-
+	Permutational invariant quantum solver (using the `piqs` module), lattice models (developed in GSOC 2019).
 
 ## About QuTiP Development
 
