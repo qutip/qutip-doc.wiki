@@ -19,7 +19,7 @@
 - For this reason QuTiP is a software born out of the quantum optics community and that has become increasingly relevant for the quantum computing community, as current quantum computing devices are noisy (NISQ definition by Preskill).  
 - pypinfo data shows that QuTiP is popular in countries that are strong in quantum tech and quantum computing research, eg, The Netherlands in the top five, as well as countries that benefit in the use of OSS for university coursework, eg, India. 
 - In the past three years, there has been an evolution in the quantum tech community, which has embraced OSS. 
-- OSS libraries are used as a means to grow the user base, as well as in a more structural way for quantum computers, as they provide cloud access to quantum devices (see IBM Q, Rigetti Computing and D-Wave).
+- OSS libraries are used as a means to grow the user base, as well as in a more structural way for quantum computers, as they provide cloud access to quantum devices, e.g., IBM Q.
 - QuTiP is the only major library that has continued to thrive in this ecosystem, competing with other library packages that are funded by corporations or VC-backed startups/ 
 - Since the tools of QuTiP provide a common ground to study quantum mechanics, it is important that this independent project is provided with the necessary support to thrive
 - As access to quantum computers becomes more and more widespread also for the use of data scientist and QuTiP's popularity grows even more for undergraduate and graduate courses, becoming the de-facto standard OSS to study quantum optical systems, it is imperative that the QuTiP library makes a quality jump to provide a comprehensive introduction to its tools for a much broader community of users. 
@@ -33,7 +33,7 @@ The other task would be to design new tutorials which teach quantum physics with
 
 An additional task would be to make a `qutip/papers` section which reproduces interesting results from research papers using QuTiP. There are some examples such as the [qutip.piqs]() notebooks, optics or even a completely independent set of docs, e.g., matsubara(). A set of instructions on how to "Make your code count" should complement this so that researchers can easily add their code examples as a supplement to their research papers which use QuTiP.
 
-### Re-rendering docs
+### 1 - Re-rendering docs
 - The single major task would be fixing current Sphinx incompatibilities, which currently require a tailored setting of dependencies every time the documentation is built. Note that the documentation is built from the `qutip/qutip-doc` and not from the `qutip/qutip` one. See [PR 70](https://github.com/qutip/qutip-doc/pull/70), which began addressing a complete re-rendering of the basic documentation from scratch.
 
 - Add an automated running of the scripts which generate the different plots without using the Ipython directives as sometimes they break the whole documentation building process. One alternative would be to use [sphinx doctests](http://www.sphinx-doc.org/en/master/usage/extensions/doctest.html) to run code snippets.
@@ -53,7 +53,7 @@ Most of the tasks described above have associated qutip-doc issues with further 
 
 All of the tasks listed above will not require previous knowledge of QuTiP for their successful completion. We have experience in mentoring students and researchers from the undergraduate level to the postdoc level, and as previous GSoC students and current GSoC mentors we have clarity on the important tasks that maximize a projects fruitful progression: communication, guidance, availability, and clear deliverables.
 
-### Quantum mechanics with QuTiP
+### 2 - Quantum mechanics course with QuTiP
 
 
 
@@ -76,30 +76,29 @@ unitary operator evolution
 Time-dependent Hamiltonians
 
 - Open quantum systems
-System environment interactions
-Lindblad model
-Bloch Redfield model
-HEOM
-(others?)
+* System environment interactions
+* Lindblad model
+* Bloch-Redfield model
+* Hierarchy Equations of Motion (HEOM)
 
 - Stochastic
-Stochastic Schrödinger
-Stochastic ME
-Monte-Carlo
+* Stochastic Schrödinger equation
+* Stochastic master equations (`smesolve`)
+* Monte-Carlo quantum trajectories
 
 - Quantum Optics
-Jaynes Cummings
-RWA
-Opto-mechanics
+* Jaynes Cummings model
+Rotating-wave approximation (RWA) and the ultrastrong-coupling regime
+* Opto-mechanics systems
 
 - Quantum Information Processing
-Gates
-Circuits
-Algorithms
-Error protection / correction
+* Gates informations
+* Circuits
+* Algorithms
+* Error protection / correction
 
 - Quantum Control
-Control theory 
+* Control theory 
 	- controls and targets
 	- Lie rank criterion
 
@@ -109,13 +108,16 @@ Control theory
 	- Krotov
 
 - Many-body systems
-	PIQs, lattices ??
+	Permutational invariant quantum solver (PIQS), lattice models (developed in GSOC 2019)
 
+
+## About QuTiP Development
+
+General information about Contributing to QuTiP development can be found [here](https://github.com/qutip/qutip-doc/blob/master/qutip_dev_contrib.md).
 
 **How QuTiP's documentation is built**: 
 
-Our documentation is
-built with [Sphinx](http://www.sphinx-doc.org) with a theme from [Read the Docs](https://readthedocs.org). We make sure that new `.py` files in the `qutip/qutip` folder have high-quality docstrings written by the contributors, and that these render well in the Sphinx-generated API documentation in `qutip/qutip-doc`, generated using readthedocs and hosted on qutip.org. Every time we build a new major release (every few months), we build a new documentation (version currently at 4.3). This is updated with a graph tree of existing code, updated list of contributors, and users guide examples. Alex Pitchford, lead developer, is in charge of the documentation in QuTiP. 
+Our documentation is built with [Sphinx](http://www.sphinx-doc.org) with a theme from [Read the Docs](https://readthedocs.org). We make sure that new `.py` files in the `qutip/qutip` folder have high-quality docstrings written by the contributors, and that these render well in the Sphinx-generated API documentation in `qutip/qutip-doc`, generated using readthedocs and hosted on qutip.org. Every time we build a new major release (every few months), we build a new documentation (version currently at 4.3). This is updated with a graph tree of existing code, updated list of contributors, and users guide examples. Alex Pitchford, lead developer, is in charge of the documentation in QuTiP. 
 
 **Current documentation**:
 
