@@ -66,58 +66,28 @@ The ideal candidate is a technical writer familiar with quantum optics and quant
 
 This project idea stems from the opportunity of extending the way QuTiP is used to teach quantum optics and quantum information science. A series of lectures could be tailored on the following main points:
 
-- Quantum states and their representation
-* qubit states - vector and Bloch sphere (using the `Bloch` class)
-* fock, coherent states (using the `fock` and `coherent` functions)
-* mixed states, density matrices
-* Hilbert spaces, compound systems (using the `tensor` function)
+- Quantum states and their representation: Qubit states - vector and Bloch sphere (using the `Bloch` class). Fock, coherent states (using the `fock` and `coherent` functions). Mixed states, density matrices. Hilbert spaces, compound systems (using the `tensor` function)
 
-- Quantum operators
-* Unitary transformations
-* Measurement operators
+- Quantum operators: Unitary transformations. Measurement operators.
 
-- Unitary evolution
-* The Hamiltonian
-* Schrödinger equation (using `mesolve`)
-* state evolution
-* Schrödinger operator equation
-* unitary operator evolution
-* Time-dependent Hamiltonians
+- Unitary evolution: The Hamiltonian. Schrödinger equation (using `mesolve`). State evolution. Schrödinger operator equation. Unitary operator evolution. Time-dependent Hamiltonians.
 
-- Open quantum systems
-* System environment interactions
-* Lindblad model (using `mesolve`)
-* Bloch-Redfield model (using the `bloch_redfield_solve `)
-* Hierarchy Equations of Motion (using the `HEOMSolver`)
+- Open quantum systems: System environment interactions. Lindblad model (using `mesolve`). Bloch-Redfield model (using the `bloch_redfield_solve `). Hierarchy Equations of Motion (using the `HEOMSolver`)
 
-- Stochastic
-* Stochastic Schrödinger equation (`ssesolve`)
-* Stochastic master equations (`smesolve`)
-* Monte-Carlo quantum trajectories (`mcsolve`)
+- Stochastic solvers: Stochastic Schrödinger equation (`ssesolve`); Stochastic master equations (`smesolve`). Monte-Carlo quantum trajectories (`mcsolve`).
 
-- Quantum Optics
-* Jaynes Cummings model
-Rotating-wave approximation (RWA) and the ultrastrong-coupling regime
-* Opto-mechanics systems
+- Quantum Optics: Jaynes Cummings model; Rotating-wave approximation (RWA) and the ultrastrong-coupling regime; Opto-mechanics systems.
 
-- Quantum Information Processing (using the `qip` module)
-* Gates informations
-* Circuits
-* Algorithms
-* Error protection / correction
+- Quantum Information Processing (using the `qip` module): Gates informations. Circuits. Algorithms. Error protection / correction.
 
 - Quantum Control 
-* Control theory 
-	- controls and targets
-	- Lie rank criterion
+Control theory 
+	- controls and targets, Lie rank criterion
 
-- Optimisation algorithms (using the `pulseoptim` module)
-	- GRAPE
-	- CRAB
-	- Krotov
+Optimisation algorithms (using the `pulseoptim` module)
+	- GRAPE, CRAB, Krotov.
 
-- Many-body systems
-	Permutational invariant quantum solver (using the `piqs` module), lattice models (developed in GSOC 2019).
+- Many-body systems: Permutational invariant quantum solver (using the `piqs` module); lattice models (developed in GSOC 2019).
 
 ## About QuTiP Development
 
