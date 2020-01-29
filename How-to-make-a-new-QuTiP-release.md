@@ -1,0 +1,1 @@
+The information is here https://github.com/qutip/qutip-doc/blob/master/release_distribution.rst
