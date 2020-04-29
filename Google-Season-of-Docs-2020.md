@@ -1,5 +1,13 @@
 [Google Season of Docs](https://developers.google.com/season-of-docs/docs/) aims to "provide a framework for technical writers and open source projects to work together towards the common goal of improving an open source project's documentation."
 
+### Supporting Organization
+QuTiP is applying to Google Season of Docs 2020 with [Unitary Fund](http://unitary.fund/), a 501(c)(3) non-profit organization that helps creating a quantum technology ecosystem that benefits the most people. QuTiP is an affiliated project of Unitary Fund. 
+
+### Mentors
+- Alex Pitchford, @ajgpitch
+- Shahnawaz Ahmed, @quantshah
+
+
 ### How does it work?
 
 - Open source organizations apply to be mentor organizations in this year's Season of Docs. They may submit a list of documentation project ideas with their applications.
